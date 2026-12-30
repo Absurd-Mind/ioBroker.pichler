@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "pichler",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "news": {
+      "0.2.3": {
+        "en": "fix cheerio import for cheerio >= 1.0.0",
+        "de": "Fix Cheerio-Import für Cheerio >= 1.0.0",
+        "ru": "исправить импорт cheerio для cheerio >= 1.0.0",
+        "pt": "fix cherio import for cheerio >= 1.0.0",
+        "nl": "cheerio-import repareren voor cheerio >= 1.0.0",
+        "fr": "fix Cheerio import pour Cheerio >= 1.0.0",
+        "it": "fix cheerio import per cheerio =1.0.0",
+        "es": "arreglar cheerio import para cheerio >= 1.0.0",
+        "pl": "popraw import cheerio dla cheerio >= 1.0.0",
+        "uk": "виправлено імпорт cheerio для cheerio >= 1.0.0",
+        "zh-cn": "修复 cheerio >= 1.0.0 的 cheerio 导入问题"
+      },
       "0.2.2": {
         "en": "Improvement html parser",
         "de": "Verbesserung html parser",
