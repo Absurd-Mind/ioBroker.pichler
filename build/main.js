@@ -23,7 +23,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var utils = __toESM(require("@iobroker/adapter-core"));
 var import_axios = __toESM(require("axios"));
-var import_cheerio = __toESM(require("cheerio"));
+var cheerio = __toESM(require("cheerio"));
 var import_htmlParser = require("./htmlParser");
 class Pichler extends utils.Adapter {
   scanIntervall = void 0;
@@ -122,7 +122,7 @@ class Pichler extends utils.Adapter {
       const response = await import_axios.default.get(url);
       if (response.status === 200) {
         const html = response.data;
-        return import_cheerio.default.load(html);
+        return cheerio.load(html);
       } else {
         this.log.error(`HTTP Request failed with status code ${response.status}`);
       }

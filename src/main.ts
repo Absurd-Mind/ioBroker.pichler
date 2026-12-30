@@ -6,7 +6,8 @@
 // you need to create an adapter
 import * as utils from "@iobroker/adapter-core";
 import axios from "axios";
-import cheerio, { CheerioAPI } from "cheerio";
+import * as cheerio from "cheerio";
+import type { CheerioAPI } from "cheerio";
 import { HtmlParser } from "./htmlParser";
 
 // Load your modules here, e.g.:
